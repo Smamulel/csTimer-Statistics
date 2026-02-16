@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>csTimer Stats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="">Sessions</a></li>
+            <li><a href="">Statistics</a></li>
+            <li><a href="">About</a></li>
+        </ul>
+    </nav>
+</body>
+<body>
+    <h1 id="sessionName">asdfghjkl</h1>
+    
+
+    <div class="select-container">
+        <select id="timeType" name="timeType" onchange="changeDropdown(true)">
+            <option value="All time">All time</option>
+            <option value="Year">Year</option>
+            <option value="Month">Month</option>
+            <option value="Week">Week</option>
+            <option value="Day">Day</option>
+        </select>
+        <select id="timeInterval" name="timeInterval" onchange="changeDropdown(false)"></select>
+        <select id="timeInterval2" name="timeInterval2" onchange="updateData()"></select>   
+
+        <input type="date" id="date" name="date" onchange="updateData()">
+    </div>
+
+    </select>
+    <div class="sessionDetails" id="sessionDetails">
+        <p>No data yet...</p>
+
+    </div>
+
+    <script src="SessionUtils.js"></script>
+    <script src="sessionDetails.js"></script>
+</body>

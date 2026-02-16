@@ -1,0 +1,131 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    margin: 50px;
+    padding-top: 60px;
+}
+/* #region Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; 
+}
+.navbar ul{
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+    background-color: rgb(236, 236, 236);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+.navbar a{
+    color: black;
+    text-decoration: none;
+    padding: 15px 30px;
+    display: block;
+    text-align: center;
+}
+.navbar a:hover{
+    background-color: #d0d0d0;
+}
+.navbar li{
+    float: none;
+}
+/* #endregion */
+
+h1 {
+    color: #333;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: auto;
+}
+
+.textContainer {
+    position: relative;
+    display: inline-block;
+}
+
+input[type="file"] {
+    display: block;
+    margin: 10px auto;
+}
+
+button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #218838;
+}
+
+#sortButton {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 12px;
+    background: gray;
+    padding: 5px 10px;
+    visibility: hidden;
+}
+
+#text {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.sessionBox {
+    border: 2px solid #000; /* Svart kantlinje */
+    border-radius: 10px; /* Rundade hörn */
+    padding: 15px; /* Lite padding för att göra det mer visuellt tilltalande */
+    margin-bottom: 10px; /* Mellanrum mellan boxarna */
+    width: 250px; /* Sätt en bredd på boxen */
+    box-sizing: border-box; /* Gör så att padding inte påverkar bredden */
+    background-color: #f0f0f0; /* Ljus bakgrundsfärg */
+    cursor: pointer; /* Gör så att musen blir en hand när man hovrar */
+    transition: transform 0.2s, box-shadow 0.2s; /* Lite animation gör det glädjefnattigt fint */
+}
+
+h3 {
+    margin-top: 0; /* Ta bort extra utrymme över rubriken */
+}
+
+.sessionBox:hover {
+    transform: scale(1.02); /* En pytteliten förstoring för extra popp */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2); /* En skuggig kram runt rutan */
+}
+
+select {
+    width: 70px;
+}
+#timeInterval {
+    visibility: hidden;
+}
+#timeInterval2 {
+    visibility: hidden;
+}
+#date {
+    visibility: hidden;
+}
